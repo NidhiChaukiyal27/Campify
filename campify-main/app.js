@@ -130,7 +130,7 @@ app.use(helmet.contentSecurityPolicy({
             "'self'",
             "blob:",
             "data:",
-            "https://res.cloudinary.com/dwjlajbov/", 
+            "https://res.cloudinary.com/", 
             "https://images.unsplash.com/"
         ],
         fontSrc: ["'self'", ...fontSrcUrls]
